@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
+  <title>Yo-yo</title>
+  <desc>Red yo-yo spinning on a string</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF0F0"/>
+      <stop offset="100%" stop-color="#FFD7D7"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="36" fill="url(#bg)"/>
+  <circle cx="60" cy="52" r="34" fill="#FFB3B3" opacity="0.4"/>
+  <circle cx="270" cy="44" r="20" fill="#FF6B6B" opacity="0.16"/>
+  <circle cx="244" cy="76" r="10" fill="#FF6B6B" opacity="0.12"/>
+  <path d="M20 186C72 148 118 150 168 182C218 214 264 214 300 182V240H20Z" fill="#FFFFFF" opacity="0.42"/>
+  <g transform="translate(42 38)">
+    <circle r="22" fill="#FF6B6B" stroke="#24415D" stroke-width="5"/>
+    <text x="0" y="8" text-anchor="middle" font-family="Trebuchet MS, Arial Rounded MT Bold, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">Y</text>
+  </g>
+  <g transform="translate(160 128)">
+<g transform="translate(0 0)">
+  <path d="M0 -78C0 -42 18 -18 18 12" fill="none" stroke="#24415D" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="0" cy="38" r="42" fill="#FF6B6B" stroke="#24415D" stroke-width="6"/>
+  <circle cx="0" cy="38" r="18" fill="#FFFFFF" opacity="0.25"/>
+  <circle cx="-12" cy="30" r="4.5" fill="#24415D"/>
+  <circle cx="12" cy="30" r="4.5" fill="#24415D"/>
+  <path d="M-2 48C8 56 18 56 28 48" fill="none" stroke="#24415D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M0 -92L12 -110" stroke="#FFD166" stroke-width="6" stroke-linecap="round"/>
+  <path d="M0 -92L-12 -110" stroke="#FFD166" stroke-width="6" stroke-linecap="round"/>
+</g>
+  </g>
+  <g fill="#FFD166" opacity="0.82">
+    <circle cx="256" cy="74" r="5"/>
+    <circle cx="274" cy="92" r="4"/>
+    <circle cx="252" cy="102" r="3.5"/>
+  </g>
+</svg>

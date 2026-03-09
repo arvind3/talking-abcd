@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SIPs - Self-Describing ABCD</title>
+    <meta
+      name="description"
+      content="A joyful alphabet playground for toddlers with 26 storytelling cards, friendly illustrations, and browser-based speech."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">SIPs - Self-Describing ABCD</p>
+          <h1>Tap a letter. Meet a character. Hear a happy little story.</h1>
+          <p class="hero-text">
+            SIPs helps children ages 2 to 5 explore the alphabet with playful
+            picture cards, first-person stories, and calm, friendly narration.
+          </p>
+          <div class="hero-actions">
+            <button class="hero-button hero-button--primary" id="surprise-button" type="button">
+              Surprise Me
+            </button>
+            <button class="hero-button hero-button--secondary" id="stop-all-button" type="button">
+              Stop Story
+            </button>
+          </div>
+          <div class="hero-chips" aria-label="Highlights">
+            <span class="hero-chip">26 alphabet cards</span>
+            <span class="hero-chip">Built for little hands</span>
+            <span class="hero-chip">Speech powered by your browser</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Progress">
+          <div class="panel-card panel-card--sunrise">
+            <p class="panel-label">Today's little adventure</p>
+            <p class="panel-value" id="hero-message">Pick any card to begin.</p>
+          </div>
+          <div class="panel-card panel-card--mint">
+            <p class="panel-label">Stories heard</p>
+            <p class="panel-value">
+              <span id="listened-count">0</span>
+              <span class="panel-soft">of 26</span>
+            </p>
+          </div>
+          <div class="panel-art" aria-hidden="true">
+            <div class="panel-bubble panel-bubble--apple">A</div>
+            <div class="panel-bubble panel-bubble--moon">M</div>
+            <div class="panel-bubble panel-bubble--zebra">Z</div>
+          </div>
+        </aside>
+      </header>
+
+      <main>
+        <section class="intro-strip" aria-label="Instructions">
+          <p class="intro-title">How it works</p>
+          <p class="intro-text">
+            Each card has a picture, a letter, and a play button. Tap a card to
+            hear the object talk about itself in a simple, cheerful voice.
+          </p>
+          <p class="speech-note" id="speech-note">
+            Loading speech voices for storytelling...
+          </p>
+        </section>
+
+        <section class="grid-section" aria-labelledby="alphabet-heading">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow eyebrow--small">Alphabet Story Cards</p>
+              <h2 id="alphabet-heading">Meet all 26 characters</h2>
+            </div>
+            <p class="section-help">Only one card speaks at a time.</p>
+          </div>
+          <div class="card-grid" id="card-grid" aria-live="polite"></div>
+        </section>
+      </main>
+    </div>
+
+    <aside class="player-dock" id="player-dock" aria-live="polite">
+      <div class="player-copy">
+        <p class="player-label">Now playing</p>
+        <p class="player-title" id="player-title">No story playing yet</p>
+      </div>
+      <div class="player-actions">
+        <button class="dock-button dock-button--soft" id="replay-button" type="button">
+          Replay
+        </button>
+        <button class="dock-button dock-button--bold" id="dock-stop-button" type="button">
+          Stop
+        </button>
+      </div>
+    </aside>
+
+    <div class="sr-only" id="live-status" aria-live="polite"></div>
+
+    <template id="card-template">
+      <article class="alphabet-card">
+        <div class="sparkle-layer" aria-hidden="true"></div>
+        <div class="card-top">
+          <span class="letter-pill"></span>
+          <span class="status-pill">Ready</span>
+        </div>
+        <button class="card-visual" type="button">
+          <img class="card-image" loading="lazy" decoding="async" />
+        </button>
+        <div class="card-body">
+          <div class="word-row">
+            <div>
+              <p class="card-word"></p>
+              <p class="card-caption"></p>
+            </div>
+            <span class="listen-star" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">
+                <path
+                  d="M12 2.6l2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9l6.1-.9L12 2.6z"
+                  fill="currentColor"
+                />
+              </svg>
+            </span>
+          </div>
+          <div class="card-actions">
+            <button class="card-button card-button--play" type="button">Play Story</button>
+            <button class="card-button card-button--stop" type="button">Stop</button>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

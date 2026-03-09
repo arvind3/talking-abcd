@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
+  <title>Fish</title>
+  <desc>Smiling orange fish swimming with bubbles</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E3FAFF"/>
+      <stop offset="100%" stop-color="#BFEFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="36" fill="url(#bg)"/>
+  <circle cx="60" cy="52" r="34" fill="#8ADBF7" opacity="0.4"/>
+  <circle cx="270" cy="44" r="20" fill="#23B5D3" opacity="0.16"/>
+  <circle cx="244" cy="76" r="10" fill="#23B5D3" opacity="0.12"/>
+  <path d="M20 186C72 148 118 150 168 182C218 214 264 214 300 182V240H20Z" fill="#FFFFFF" opacity="0.42"/>
+  <g transform="translate(42 38)">
+    <circle r="22" fill="#23B5D3" stroke="#24415D" stroke-width="5"/>
+    <text x="0" y="8" text-anchor="middle" font-family="Trebuchet MS, Arial Rounded MT Bold, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">F</text>
+  </g>
+  <g transform="translate(160 128)">
+<g transform="translate(0 4)">
+  <ellipse cx="-8" cy="0" rx="58" ry="36" fill="#FF9B54" stroke="#24415D" stroke-width="6"/>
+  <path d="M42 0L82 -28L82 28Z" fill="#FFB26B" stroke="#24415D" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M-12 0C8 -18 26 -18 44 0C26 18 8 18 -12 0Z" fill="#FFC971" opacity="0.85"/>
+  <circle cx="-28" cy="-6" r="4.5" fill="#24415D"/>
+  <path d="M-18 14C-8 24 8 24 18 14" fill="none" stroke="#24415D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M6 -32L18 -52L28 -28" fill="#FFD166" stroke="#24415D" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="78" cy="-46" r="8" fill="#8ADBF7" opacity="0.9"/>
+  <circle cx="96" cy="-28" r="6" fill="#8ADBF7" opacity="0.8"/>
+  <circle cx="110" cy="-12" r="4" fill="#8ADBF7" opacity="0.7"/>
+</g>
+  </g>
+  <g fill="#FFE082" opacity="0.82">
+    <circle cx="256" cy="74" r="5"/>
+    <circle cx="274" cy="92" r="4"/>
+    <circle cx="252" cy="102" r="3.5"/>
+  </g>
+</svg>

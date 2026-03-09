@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="title desc">
+  <title>Rabbit</title>
+  <desc>White rabbit face with long ears</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8F7FF"/>
+      <stop offset="100%" stop-color="#EAE6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="36" fill="url(#bg)"/>
+  <circle cx="60" cy="52" r="34" fill="#D9D1FF" opacity="0.4"/>
+  <circle cx="270" cy="44" r="20" fill="#A89BFF" opacity="0.16"/>
+  <circle cx="244" cy="76" r="10" fill="#A89BFF" opacity="0.12"/>
+  <path d="M20 186C72 148 118 150 168 182C218 214 264 214 300 182V240H20Z" fill="#FFFFFF" opacity="0.42"/>
+  <g transform="translate(42 38)">
+    <circle r="22" fill="#A89BFF" stroke="#24415D" stroke-width="5"/>
+    <text x="0" y="8" text-anchor="middle" font-family="Trebuchet MS, Arial Rounded MT Bold, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF">R</text>
+  </g>
+  <g transform="translate(160 128)">
+<g transform="translate(0 0)">
+  <ellipse cx="-24" cy="-68" rx="18" ry="44" fill="#FFFFFF" stroke="#24415D" stroke-width="6"/>
+  <ellipse cx="24" cy="-68" rx="18" ry="44" fill="#FFFFFF" stroke="#24415D" stroke-width="6"/>
+  <ellipse cx="-24" cy="-70" rx="8" ry="26" fill="#FFC9DA"/>
+  <ellipse cx="24" cy="-70" rx="8" ry="26" fill="#FFC9DA"/>
+  <circle cx="0" cy="10" r="54" fill="#FFFFFF" stroke="#24415D" stroke-width="6"/>
+  <circle cx="-16" cy="4" r="4.5" fill="#24415D"/>
+  <circle cx="16" cy="4" r="4.5" fill="#24415D"/>
+  <path d="M0 16L8 24H-8Z" fill="#F59BB1"/>
+  <path d="M0 24C6 32 18 32 24 24" fill="none" stroke="#24415D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M0 24C-6 32 -18 32 -24 24" fill="none" stroke="#24415D" stroke-width="5" stroke-linecap="round"/>
+</g>
+  </g>
+  <g fill="#FFD166" opacity="0.82">
+    <circle cx="256" cy="74" r="5"/>
+    <circle cx="274" cy="92" r="4"/>
+    <circle cx="252" cy="102" r="3.5"/>
+  </g>
+</svg>
